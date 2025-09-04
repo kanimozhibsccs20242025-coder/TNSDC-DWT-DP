@@ -1,0 +1,197 @@
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+}
+
+body {
+
+  font-family: 'Segoe UI', sans-serif;
+
+  line-height: 1.6;
+
+  background: #f4f4f4;
+
+  color: #333;
+
+}
+
+header {
+
+  background: #333;
+
+  color: #fff;
+
+  padding: 10px 0;
+
+  position: sticky;
+
+  top: 0;
+
+  z-index: 1000;
+
+}
+
+.navbar {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  width: 90%;
+
+  margin: auto;
+
+}
+
+.logo {
+
+  font-size: 24px;
+
+  font-weight: bold;
+
+}
+
+.nav-links {
+
+  list-style: none;
+
+  display: flex;
+
+  gap: 20px;
+
+}
+
+.nav-links li a {
+
+  color: #fff;
+
+  text-decoration: none;
+
+  font-weight: 500;
+
+  transition: color 0.3s ease;
+
+}
+
+.nav-links li a:hover {
+
+  color: #1abc9c;
+
+}
+
+section {
+
+  padding: 60px 20px;
+
+  text-align: center;
+
+}
+
+.home {
+
+  background: #1abc9c;
+
+  color: #fff;
+
+}
+
+.about, .projects, .contact {
+
+  background: #fff;
+
+}
+
+.project-list {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  justify-content: center;
+
+  gap: 20px;
+
+  margin-top: 20px;
+
+}
+
+.project-card {
+
+  background: #f8f8f8;
+
+  border: 1px solid #ddd;
+
+  padding: 20px;
+
+  width: 250px;
+
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+
+}
+
+form {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 15px;
+
+  max-width: 400px;
+
+  margin: 20px auto;
+
+}
+
+input, textarea {
+
+  padding: 10px;
+
+  border: 1px solid #ccc;
+
+  border-radius: 5px;
+
+}
+
+button {
+
+  background: #1abc9c;
+
+  color: #fff;
+
+  border: none;
+
+  padding: 12px;
+
+  cursor: pointer;
+
+  border-radius: 5px;
+
+  font-size: 16px;
+
+}
+
+button:hover {
+
+  background: #16a085;
+
+}
+
+footer {
+
+  text-align: center;
+
+  padding: 20px;
+
+  background: #333;
+
+  color: #fff;
+
+}
